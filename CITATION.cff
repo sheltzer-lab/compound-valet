@@ -4,6 +4,7 @@ message: "If you use this software, please cite it using the metadata from this 
 type: software
 version: "1.0.0"
 date-released: "2026-12-31"
+doi: 10.5281/zenodo.25841605
 authors:
   - family-names: Smith
     given-names: Joan C.
@@ -23,5 +24,5 @@ keywords:
 abstract: >-
   Compound VALET (Verification Agent for Literature-based Evaluation of Targets)
   is a multi-agent literature-verification pipeline for evaluating whether
-  published evidence supports a small-molecule compound's stated target, together
-  with Paper Query for checking compounds used in research manuscripts.
+  published evidence supports a small-molecule compound's stated target. Please
+  see https://compoundvalet.ai for the live version and further detail.

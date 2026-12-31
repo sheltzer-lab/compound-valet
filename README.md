@@ -1,5 +1,7 @@
 # Compound VALET
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25841605.svg)](https://doi.org/10.5281/zenodo.25841605)
+
 The VALET pipeline writes a report for each compound: does the published evidence support the compound's stated target? This repository holds the pipeline ([Pipeline](#pipeline)) and Paper Query, which checks the compounds research papers use against those reports ([Paper Query](#paper-query)).
 
 AI coding agents: read [AGENTS.md](AGENTS.md) first.
@@ -106,4 +108,4 @@ This software is licensed under the [PolyForm Noncommercial License 1.0.0](LICEN
 
 ## Citation
 
-If you use Compound VALET, please cite it using the metadata in [CITATION.cff](CITATION.cff) (or GitHub's "Cite this repository" button).
+If you use Compound VALET, please cite it via Zenodo ([10.5281/zenodo.25841605](https://doi.org/10.5281/zenodo.25841605)) or the metadata in [CITATION.cff](CITATION.cff) (or GitHub's "Cite this repository" button).
