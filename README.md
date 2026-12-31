@@ -99,3 +99,11 @@ It needs Gemini on Vertex AI (`GOOGLE_CLOUD_PROJECT`), a Cloud Storage bucket (`
 | [docs/glossary.md](docs/glossary.md) | Verdict, selectivity grade, PI, reviewer and other terms |
 | [docs/paper_query.md](docs/paper_query.md) | Paper Query: its stages, colours, files and cost |
 | [AGENTS.md](AGENTS.md) | Instructions for AI coding agents |
+
+## License
+
+This software is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md) (`PolyForm-Noncommercial-1.0.0`). It is free to use, modify, and share for noncommercial and academic research purposes; commercial use is not permitted under this license.
+
+## Citation
+
+If you use Compound VALET, please cite it using the metadata in [CITATION.cff](CITATION.cff) (or GitHub's "Cite this repository" button).

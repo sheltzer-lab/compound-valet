@@ -2,13 +2,24 @@ cff-version: 1.2.0
 title: Compound VALET
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
+version: "1.0.0"
+date-released: "2026-12-31"
 authors:
   - family-names: Smith
     given-names: Joan C.
   - family-names: Sheltzer
     given-names: Jason M.
+repository-code: "https://github.com/sheltzer-lab/compound-valet"
 url: "https://compoundvalet.ai"
-license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+license: PolyForm-Noncommercial-1.0.0
+keywords:
+  - chemical probes
+  - small-molecule pharmacology
+  - target verification
+  - literature verification
+  - drug discovery
+  - multi-agent systems
+  - large language models
 abstract: >-
   Compound VALET (Verification Agent for Literature-based Evaluation of Targets)
   is a multi-agent literature-verification pipeline for evaluating whether
